@@ -1,0 +1,2 @@
+id,status,ip,latitude,longitude,send_date,reported,modified_date,email,first_name,last_name,position
+SwuJyTq,Submitted Data,192.168.17.1,0,0,2026-12-03T12:30:38.477110928Z,false,2026-12-03T12:38:50.396374705Z,test.recipient@lab.local,sam,raj,IT
