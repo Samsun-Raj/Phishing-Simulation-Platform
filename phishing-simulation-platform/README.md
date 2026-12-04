@@ -1,6 +1,6 @@
 # Phishing Simulation Platform
 
-A self-hosted phishing simulation platform built with [GoPhish](https://getgophish.com/), designed to run controlled, consent-based phishing awareness tests. Built as the fourth resume project in an ongoing cybersecurity home-lab portfolio — a red-team counterpart to the detection-focused [Phishing Detection & Response Lab](../phishing-detection-lab) (Project 3).
+A self-hosted phishing simulation platform built with [GoPhish](https://getgophish.com/), designed to run controlled, consent-based phishing awareness tests. Built as the fourth resume project in an ongoing cybersecurity home-lab portfolio — a red-team counterpart to the detection-focused [Phishing Detection & Response Lab](.
 
 **Author:** S Samsun Sundar Raj B.E
 
